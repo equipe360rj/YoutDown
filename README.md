@@ -1,7 +1,5 @@
 A powerful, user-friendly desktop application for downloading YouTube videos and audio. Built with Python, PyQt5, and yt-dlp, it offers a "Premium" experience with a dark mode UI, batch processing, and embedded dependencies for standalone usage.
 
-![YouTube Downloader](assets/icon.ico)
-
 ## Features
 
 - **Batch Downloading**: Download multiple videos at once by pasting links (one per line).
